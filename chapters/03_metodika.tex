@@ -4,9 +4,9 @@ Nižšie uvedené časti detailne popisujú celú štruktúru meracieho
 cyklu, zberu dát, výpočtu rozličných veličín a interakcie s
 meraním.
 \subsection*{Teoretický úvod}
-Táto časť merania má za úlohu všeobecne vysvetliť
+Táto časť merania má za úlohu v prvom rade všeobecne vysvetliť
 jeho charakter -- aké sú zaznamenávané merané veličiny,
-čo meraním vieme zistiť a ďalšie poznatky.
+čo meraním vieme zistiť a ďalšie poznatky. V druhom rade uvádza nášmu meraniu-špecifické úpravy, ktoré boli vykonané pre vylepšenie kvality alebo pre iné dôvody.
 
 \subsection*{Použité meracie prístroje}
 Sekcia použité meracie prístroje uvedie
@@ -24,9 +24,7 @@ optické a iné prvky je uvedená v Prílohe~B (Obr.~\ref{fig:schematic_legend})
 Táto kapitola v prvom rade popíše postup merania, ak by sa vykonávalo
 manuálne. Následne vysvetlí, akým spôsobom je meranie automatizované a
 ukáže, ako automatizácia zjednodušuje merací proces. Krok po kroku popíše,
-ako postupuje merací cyklus, kedy a aké veličiny sú zaznamenávané, kedy prebieha písanie
-dát do súborov a ako je zabezpečený štart, priebeh a ukončenie merania voči
-anomáliám. Všetky meracie aplikácie boli postavené s nasledovnou architektúrou:
+aké špecifické knižnice, okrem globálnych, boli použité, ako postupuje merací cyklus, kedy a aké veličiny sú zaznamenávané, kedy prebieha písanie dát do súborov a ako je zabezpečený štart, priebeh a ukončenie merania voči anomáliám. Všetky meracie aplikácie boli postavené s nasledovnou architektúrou:
 
 \begin{itemize}
     \item Backend: Python, aplikačné prostredie: knižnica \code{Flask}, lokálny hosting aplikácie: knižnica \code{Waitress}, komunikácia s frontend-om: knižnica \code{jsonify} na posielanie \ac{json} súborov v réalnom čase.
@@ -68,8 +66,7 @@ pre zjednodušenie kontroly zvolili \textbf{totožné} vzorky. Nižšie sú
 dané vzorky bližšie charakterizované.
 
 \subsubsection*{Validačné meranie}
-
+Validačné meranie bolo vykonávané na vzorke \textbf{Thorlabs SM05PD2A Mounted Silicon Photodiode}. Toto meranie má za úlohu porovnať naše výsledky s výsledkami od výrobcu.
 
 \subsubsection*{Reálne meranie}
-
-
+Reálne meranie bolo vykonané na vzorke PCD4 (interné označenie), fotodiódu vyrobenú na ústave v čistých priestoroch. P-N prechod, ktorý je charakteristický pre všetky diódy, je pri tejto vzorke tvorený bórom-dopovaným diamantom (P-typ) na ktorom je vytvorená vrstva Oxidu Galitého (N-typ). Detailnejšia schéma vzorky je v Prílohe~B (Obr.~\ref{fig:scheme_pcd4}) aj s mikroskopickými fotografiami (Obr.~\ref{fig:micro_pcd4}) a UV-mikroskopickými fotografiami (Obr.~\ref{fig:micro_uv_pcd4}). Toto meranie má za účel ukázať schopnosť pracoviska kvalitne charakterizovať nekomerčné a neideálne vzorky, čo je hlavný cieľ merania.
