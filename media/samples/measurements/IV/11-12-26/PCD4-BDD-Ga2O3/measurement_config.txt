@@ -1,0 +1,26 @@
+=========================================
+IV-CHARACTERISTICS MEASUREMENT CONFIGURATION
+=========================================
+Date:               2026-12-11 16:26:09
+File Name:          PCD4-BDD-Ga2O3
+Measurement Mode:   dark_light
+Sample Name:        PCD4-BDD-Ga2O3
+Sample Active Area: N/A (raw A only)
+
+--- KEITHLEY 6487 SWEEP ---
+Start Voltage:      -5.0 V
+Stop Voltage:       5.0 V
+Step Voltage:       0.1 V
+Dual Sweep:         NO (single pass)
+Sweep Points/Pass:  101
+Source Range:       10 V
+Current Limit:      0.025 A
+Averaging Points:   2
+Settle Time:        0.2 s
+Integration (NPLC): 1 PLC
+
+--- ILLUMINATION (MSH-300 / FW102C) ---
+Wavelength:         240 nm
+Slit Width:         5 mm
+FW102C Filter Wheel: Connected
+=========================================

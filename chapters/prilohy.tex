@@ -1,0 +1,227 @@
+% -- PRÍLOHY (nečíslované strany, nepočítajú sa do rozsahu práce) --
+\clearpage
+\pagestyle{empty}
+\addtocontents{toc}{\protect\contentsline{section}{Prílohy}{}{}}
+
+\section*{Zoznam príloh}
+\begin{itemize}
+    \item[] \textbf{Príloha A:} Použité meracie zariadenia | schémy a obrázky
+    \item[] \textbf{Príloha B:} Metodika | legenda schém, pseudokód, dizajn...
+    \item[] \textbf{Príloha C:} Ukážka konfiguračného súboru a odkaz na zdrojový kód
+\end{itemize}
+
+% --- Príloha A ---
+\clearpage
+\section*{Príloha A: Charakterizácia meracích prístrojov}
+Pokiaľ nie je uvedené inak, všetky schémy a popisy sú zozbierané zo stránok alebo manuálov výrobcov.
+\label{app:obrazky_pristroje}
+
+% Keithley
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{media/devices/keithley/6487_FRT_CAT_OL SBG}
+    \caption{Predný panel pikoampérmetra.}
+    \label{fig:panel_keithley}
+\end{figure}
+
+% LDLS
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{media/devices/LDLS/scheme}
+    \caption{Stavba hlavy lampy a kontrolnej jednotky \ac{ldls}.}
+    \label{fig:schema_ldls}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{media/devices/LDLS/eq_EQ-99XFC_ce01_en,0}
+    \caption{Závislosť výkonu na plochu od vlnovej dĺžky.}
+    \label{fig:spektralny_vykon_ldls}
+\end{figure}
+
+% MSH-300
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{media/devices/msh-300/msh-optical_scheme}
+    \caption{Optická schéma vnútra monochromátora. Pozn.: Naša implementácia neobsahuje voliteľnú výstupnú štrbinu.}
+    \label{fig:msh-300}
+\end{figure}
+
+% REF: SM05PD2A
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.82\textwidth,height=0.38\textheight,keepaspectratio]{media/devices/ref/sm05pd2a_responsivity}
+    \caption{Krivka spektrálnej responzivity kremíkovej fotodiódy Thorlabs SM05PD2A (senzor FDS010, 200--1100~nm).}
+    \label{fig:sm05pd2a}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth,height=0.36\textheight,keepaspectratio]{media/devices/ref/sm05pd2a_drawing}
+    \caption{Rozmerový výkres a mechanická konštrukcia fotodiódy Thorlabs SM05PD2A (závit SM05, konektor SMA, aktívna plocha 0,8~mm$^2$).}
+    \label{fig:sm05pd2a_drawing}
+\end{figure}
+
+% REF: 918D-UV-0D3R
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.72\textheight,keepaspectratio]{media/devices/ref/newport_918d_responsivity}
+    \caption{Kalibračná krivka spektrálnej responzivity referenčného fotodetektora Newport 918D-UV-OD3R (200--1100~nm, krok 10~nm): (a)~bez atenuátora, (b)~s~integrovaným atenuátorom OD3.}
+    \label{fig:918D-UV-0D3R}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.42\textwidth,height=0.34\textheight,keepaspectratio]{media/devices/ref/newport_918d_attenuator_dial}
+    \caption{Optická hlava referenčného fotodetektora Newport série 918D so vstupnou apertúrou a prepínačom integrovaného atenuátora OD3.}
+    \label{fig:918D_attenuator}
+\end{figure}
+
+% FW102C
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.88\textwidth,height=0.58\textheight,keepaspectratio]{media/devices/fw102c/fw102c_drawing}
+    \caption{Rozmerový výkres a rozloženie rozhraní motorizovaného 6-polohového filtrového kolesa Thorlabs FW102C (apertúry A/B, ovládacie prvky, konektory Trigger, \ac{rs-232}, \ac{usb} a napájanie).}
+    \label{fig:fw102c}
+\end{figure}
+
+% MC2000B
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.36\textheight,keepaspectratio]{media/devices/mc2000b/mc2000b_front_panel}
+    \caption{Predný panel riadiacej jednotky optického choppera Thorlabs MC2000B s~popisom ovládacích prvkov a \ac{bnc} konektorov (Ext Input, Ref Output).}
+    \label{fig:mc2000b_panel}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.78\textwidth,height=0.42\textheight,keepaspectratio]{media/devices/mc2000b/mc2000b_chopper_head}
+    \caption{Rozmerový výkres optickej hlavy choppera Thorlabs MC2000B s~osadenou clonou MC1F10HP.}
+    \label{fig:mc2000b_head}
+\end{figure}
+
+% Zurich Instruments MFLI
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.35\textheight,keepaspectratio]{media/devices/zhinst_mfli/mfli_front_panel}
+    \caption{Predný panel lock-in zosilňovača Zurich Instruments MFLI s~rozložením \ac{bnc} konektorov prúdového a napäťových vstupov, signálových výstupov a pomocných/referenčných portov.}
+    \label{fig:mfli_panel}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{media/devices/zhinst_mfli/mfli_overview_diagram}
+    \caption{Funkčná bloková schéma lock-in zosilňovača Zurich Instruments MFLI zobrazujúca prúdový a napäťový vstup, A/D prevodníky, demodulátory, interný Web \& Data Server (LabOne), rozhranie Ethernet 1~GbE a synchronizačné porty.}
+    \label{fig:mfli_schema}
+\end{figure}
+
+% --- Príloha B ---
+\clearpage
+\section*{Príloha B: Metodika | pseudokód a legenda schém}
+\label{metodika}
+Kompletný zdrojový kód automatizačných skriptov, ovládačov prístrojov a webových aplikácií je dostupný v repozitári na adrese \url{https://github.com/cenkner-maximilian/SAS-optical-setup-control}.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{media/schemes/legenda}
+    \caption{Legenda s opisom schématických značiek použitých v práci.}
+    \label{fig:schematic_legend}
+\end{figure}
+
+\clearpage
+\newpage
+\begin{lstlisting}[language=Python, caption={Základná abstraktná trieda \texttt{Device}, z ktorej dedí každé meracie zariadenie.}, label={lst:abc_device}]
+from abc import ABC, abstractmethod
+
+class Device(ABC):
+    def __init__(self, name, description):
+        self.name = name
+        self.description = description
+
+    @abstractmethod
+    def connect(self):
+        pass
+
+    @abstractmethod
+    def disconnect(self):
+        pass
+
+    def __repr__(self):
+        return f"This is a measurement device \"{self.name}\".\nDescription: {self.description}"
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python, caption={Pseudokód základnej triedy meracieho prístroja dedenej zo šablóny \texttt{Device}.}, label={lst:device_pseudocode}]
+from devices.device_template import Device
+
+class Device1(Device):
+    def __init__(self, name="Device1", description="This is Device1"):
+        super().__init__(name, description)
+
+    def connect(self):
+        # Zariadeniu-špecifický kód na pripojenie
+        print(f"Connecting to {self.name}")
+
+    def disconnect(self):
+        # Zariadeniu-špecifický kód na odpojenie
+        print(f"Disconnecting from {self.name}")
+\end{lstlisting}
+
+\newpage
+\begin{lstlisting}[language=Python, caption={Základná abstraktná trieda \texttt{Measurement}, z ktorej dedí každé meranie.}, label={lst:abc_measure}]
+from abc import ABC, abstractmethod
+
+class Measurement(ABC):
+
+    @abstractmethod
+    def measure(self):
+        pass
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python, caption={Základná trieda merania, obsahujúca vlastné metódy a premenné.}, label={lst:measure_pseudocode}]
+#Importuje ABC triedu z priečinka
+from devices.measurement_template import *
+#Importuje triedy meracích zariadení, ktorých metódy bude počas merania volať
+from devices.device1 import *
+import numpy as np
+
+class Measurement1(Measurement):
+    def __init__(self):
+        """
+            Inicializuje všetky premenné
+        """
+        # Zariadenie
+        self.device1 = None
+        self.device1.voltage_range = [0, 5, 10] # List s napätiami
+
+        # Premenné aktualizované počas merania
+        self.live_voltage = None
+        self.live_photocurrent = None
+
+        # Stav merania
+        self.live = False
+
+    def connect_device1(self):
+        self.device1 = Device1()
+        self.device1.connect()
+
+    def measure(self):
+        for voltage in self.device1.voltage_range:
+            # Adaptácia merania s Keithley 6487
+            self.live_voltage = self.device1.write(f":SOUR:VOLT {voltage}") # Nastaví napätie
+            self.live_photocurrent = np.median(self.device1.query(":CURR")) # Načíta stovky hodnôt z prístroja a urobí medián
+\end{lstlisting}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{media/UI/iv2}
+    \caption{Používateľské rozhranie aplikácie IV (verzia 2.0.0) počas merania.}
+    \label{fig:iv1}
+\end{figure}
+
+% --- Príloha C ---
+\clearpage
+\section*{Príloha C: Ukážka konfiguračného súboru a odkaz na zdrojový kód}
+\label{app:kod}
+
+% Sem je možné vložiť krátku ukážku vygenerovaného konfiguračného súboru (napr. measurement_config.txt) v prostredí verbatim.
+

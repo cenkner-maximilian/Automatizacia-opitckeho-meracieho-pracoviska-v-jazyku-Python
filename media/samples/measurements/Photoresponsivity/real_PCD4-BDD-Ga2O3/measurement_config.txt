@@ -1,0 +1,36 @@
+=========================================
+PHOTORESPONSIVITY MEASUREMENT CONFIGURATION
+=========================================
+Date: 2026-12-04 13:39:21
+File Name: 1-PCD4-BDD-Ga2O3
+Reference Detector: 918D-UV-OD3R
+Reference Calibration: callibration_918D_responsivity_no_attenuator.csv
+Reference Areas (active / beam): 1 m^2 / 1 m^2
+Sample Name: PCD4-BDD-Ga2O3
+Sample Areas (active / beam): 1 m^2 / 1 m^2
+K-parameter Correction: beam_splitter_k_lambda.csv
+
+--- LOCK-IN AMPLIFIERS (MFLI 1 & 2) ---
+Time Constant:      0.9982 s
+Filter Order:       4
+Sinc Filter:        ON
+Noise Bandwidth:    0.0782 Hz
+Polling Duration:   9.98 s
+Settle Time:        9.98 s
+Start Range Ref:    1e-05 A
+Start Range Sample: 1e-04 A
+
+--- MONOCHROMATOR (MSH-300) ---
+Sweep Range:        220.0 nm to 620.0 nm
+Step Size:          2.0 nm
+Slit Width:         5.0 mm
+
+--- OPTICAL CHOPPER (MC2000B) ---
+Frequency:          21.0 Hz
+Phase:              0.0°
+Blade Type:         MC1F10HP
+
+--- VOLTAGE SOURCE (KEITHLEY 6487) ---
+Voltage Bias:       0.0 V
+Current Limit:      0.025 A
+=========================================

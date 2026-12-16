@@ -4,12 +4,58 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{times}
-\usepackage[left=2.5cm,right=2cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage[left=3.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
 \usepackage{setspace}
-\usepackage[backend=biber, style=iso-numeric, sorting=nty]{biblatex}
+\usepackage[backend=biber, style=iso-numeric, sorting=nty, maxnames=3, minnames=1]{biblatex}
 \usepackage{comment}
 \usepackage{graphicx}
 \usepackage{acro}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\definecolor{codebg}{HTML}{EEF0F4}
+\definecolor{codetext}{HTML}{1A1E2E}
+\newcommand{\code}[1]{%
+    {\setlength{\fboxsep}{1.5pt}%
+    \colorbox{codebg}{\textcolor{codetext}{\texttt{\small\vphantom{Ag()}\hspace{1.5pt}#1\hspace{1.5pt}}}}}%
+}
+\usepackage{listings}
+\renewcommand{\lstlistingname}{Výpis kódu}
+\definecolor{lstbg}{HTML}{F5F6FA}
+\definecolor{lstframe}{HTML}{D8DCF0}
+\definecolor{lstkeyword}{HTML}{3333AC}
+\definecolor{lstcomment}{HTML}{56607E}
+\definecolor{lststring}{HTML}{1B7A4A}
+\lstset{
+    backgroundcolor=\color{lstbg},
+    frame=single,
+    rulecolor=\color{lstframe},
+    framesep=6pt,
+    xleftmargin=16pt,
+    framexleftmargin=12pt,
+    basicstyle=\ttfamily\footnotesize\color{codetext},
+    keywordstyle=\color{lstkeyword}\bfseries,
+    commentstyle=\color{lstcomment}\itshape,
+    stringstyle=\color{lststring},
+    numbers=left,
+    numberstyle=\tiny\color{lstcomment},
+    numbersep=8pt,
+    breaklines=true,
+    breakatwhitespace=true,
+    tabsize=4,
+    showstringspaces=false,
+    captionpos=b,
+    inputencoding=utf8,
+    extendedchars=true,
+    literate=
+        {á}{{\'a}}1 {ä}{{\"a}}1 {č}{{\v{c}}}1 {ď}{{\v{d}}}1 {é}{{\'e}}1
+        {í}{{\'i}}1 {ĺ}{{\'l}}1 {ľ}{{\v{l}}}1 {ň}{{\v{n}}}1 {ó}{{\'o}}1
+        {ô}{{\^o}}1 {ŕ}{{\'r}}1 {š}{{\v{s}}}1 {ť}{{\v{t}}}1 {ú}{{\'u}}1
+        {ý}{{\'y}}1 {ž}{{\v{z}}}1
+        {Á}{{\'A}}1 {Ä}{{\"A}}1 {Č}{{\v{C}}}1 {Ď}{{\v{D}}}1 {É}{{\'E}}1
+        {Í}{{\'I}}1 {Ĺ}{{\'L}}1 {Ľ}{{\v{L}}}1 {Ň}{{\v{N}}}1 {Ó}{{\'O}}1
+        {Ô}{{\^O}}1 {Ŕ}{{\'R}}1 {Š}{{\v{S}}}1 {Ť}{{\v{T}}}1 {Ú}{{\'U}}1
+        {Ý}{{\'Y}}1 {Ž}{{\v{Z}}}1
+}
 \begin{comment}
 \DeclareAcronym{}{
     short={},
@@ -19,7 +65,12 @@
 
 \DeclareAcronym{sav}{
     short={SAV},
-    long={Slovenská Akadémia Vied}
+    long={Slovenská akadémia vied}
+}
+
+\DeclareAcronym{OOP}{
+    short={OOP},
+    long={Objektovo-orientované programovanie},
 }
 
 \DeclareAcronym{scpi}{
@@ -44,7 +95,7 @@
 
 \DeclareAcronym{uv-c}{
     short= {UV-C},
-    long= {Germicídne UV}
+    long= {Ultrafialové žiarenie pásma C (100--280~nm)}
 }
 
 \DeclareAcronym{bnc}{
@@ -72,6 +123,36 @@
     long={Multi-Device Synchronization}
 }
 
+\DeclareAcronym{IR}{
+    short={IR},
+    long={Infračervené žiarenie}
+}
+
+\DeclareAcronym{html}{
+    short={HTML},
+    long={HyperText Markup Language}
+}
+
+\DeclareAcronym{css}{
+    short={CSS},
+    long={Cascading Style Sheets}
+}
+
+\DeclareAcronym{js}{
+    short={JS},
+    long={JavaScript}
+}
+
+\DeclareAcronym{ai}{
+    short={AI},
+    long={umelá inteligencia}
+}
+
+\DeclareAcronym{json}{
+    short={JSON},
+    long={JavaScript Object Notation}
+}
+
 \addbibresource{literatura.bib}
 
 \onehalfspacing
@@ -79,38 +160,133 @@
 \usepackage{csquotes}
 \begin{document}
 
+% -- OBAL --
 \begin{titlepage}
-    % Názov školy alebo inštitúcie (veľkosť 14, tučné)
     \begin{center}
-        {\fontsize{14pt}{18pt}\selectfont \textbf{Elektrotechnický ústav SAV, v.v.i., Dúbravská cesta 9, 841 04 Bratislava}}
-        
-        \vspace{10cm}
-        
-        % Názov práce v strede strany, tučným písmom (veľkosť 16)
+        {\fontsize{13pt}{17pt}\selectfont
+
+        Stredná priemyselná škola elektrotechnická\\[0pt]
+        Karola Adlera 1935/5, 841 02 Bratislava IV -- Dúbravka}
+
+        \vspace{4.5cm}
+
+        {\fontsize{14pt}{18pt}\selectfont \textbf{STREDOŠKOLSKÁ ODBORNÁ ČINNOSŤ}}
+
+        \vspace{0.5cm}
+
+
+        {\fontsize{12pt}{16pt}\selectfont Č. odboru: 11 -- Informatika}
+
+        \vspace{3.5cm}
+
         {\fontsize{16pt}{20pt}\selectfont \textbf{Automatizácia optického meracieho pracoviska v jazyku Python}}
-        
-        \vspace{1cm}
-        % Označenie práce (veľkosť 12)
-        {\fontsize{12pt}{16pt}\selectfont Stredoškolská odborná činnosť}
     \end{center}
 
     \vspace*{\fill}
 
-    % Miesto vľavo dole, meno a trieda vpravo dole (veľkosť 12)
     \noindent
-    \begin{minipage}[t]{0.45\textwidth}
+    \begin{minipage}[b]{0.58\textwidth}
         \fontsize{12pt}{16pt}\selectfont
-        Bratislava \\
-        2026/2027
+        2026 \\
+        Bratislava
     \end{minipage}%
-    \begin{minipage}[t]{0.55\textwidth}
-        \raggedleft
+    \begin{minipage}[b]{0.42\textwidth}
         \fontsize{12pt}{16pt}\selectfont
-        Maximilián Cenkner\\
-        III.D
+        Riešiteľ: \\
+        \textbf{Maximilián Cenkner} \\
+        ročník štúdia: \textbf{tretí}
     \end{minipage}
 
+    \vspace{0.2cm}
+    \noindent\rule{\textwidth}{0.6pt}
+    \vspace{0.2cm}
+
+    \noindent
+    \begin{minipage}[t]{0.58\textwidth}
+        \mbox{}
+    \end{minipage}%
+    \begin{minipage}[t]{0.42\textwidth}
+        \fontsize{12pt}{16pt}\selectfont
+        \phantom{konzultant:} \\
+        \phantom{Ing. Marián Varga, PhD.}
+    \end{minipage}
+    \vspace{0.3cm}
 \end{titlepage}
+
+% -- TITULNÝ LIST --
+\newpage
+\pagestyle{empty}
+\setcounter{page}{1}
+\thispagestyle{empty}
+\begin{center}
+        {\fontsize{13pt}{17pt}\selectfont
+
+        Stredná priemyselná škola elektrotechnická\\[0pt]
+        Karola Adlera 1935/5, 841 02 Bratislava IV -- Dúbravka}
+
+    \vspace{4.5cm}
+
+    {\fontsize{14pt}{18pt}\selectfont \textbf{STREDOŠKOLSKÁ ODBORNÁ ČINNOSŤ}}
+
+    \vspace{0.5cm}
+
+    {\fontsize{12pt}{16pt}\selectfont Č. odboru: 11 -- Informatika}
+
+    \vspace{3.5cm}
+
+    {\fontsize{16pt}{20pt}\selectfont \textbf{Automatizácia optického meracieho pracoviska v jazyku Python}}
+\end{center}
+
+\vspace*{\fill}
+
+\noindent
+\begin{minipage}[b]{0.58\textwidth}
+    \fontsize{12pt}{16pt}\selectfont
+    2026 \\
+    Bratislava
+\end{minipage}%
+\begin{minipage}[b]{0.42\textwidth}
+    \fontsize{12pt}{16pt}\selectfont
+    Riešiteľ: \\
+    \textbf{Maximilián Cenkner} \\
+    ročník štúdia: \textbf{tretí}
+\end{minipage}
+
+\vspace{0.2cm}
+\noindent\rule{\textwidth}{0.6pt}
+\vspace{0.2cm}
+
+\noindent
+\begin{minipage}[t]{0.58\textwidth}
+    \mbox{}
+\end{minipage}%
+\begin{minipage}[t]{0.42\textwidth}
+    \fontsize{12pt}{16pt}\selectfont
+    konzultant: \\
+    Ing. Marián Varga, PhD.
+\end{minipage}
+\vspace{0.3cm}
+
+% -- ČESTNÉ VYHLÁSENIE --
+\newpage
+\thispagestyle{empty}
+\vspace*{\fill}
+\noindent\textbf{Čestné vyhlásenie}
+
+\vspace{0.4cm}
+\noindent Čestne vyhlasujem, že som prácu Stredoškolskej odbornej činnosti na tému \textit{Automatizácia optického meracieho pracoviska v jazyku Python} vypracoval samostatne pod odborným vedením konzultanta s použitím uvedených informačných zdrojov a nástrojov a nepredložil som ju v žiadnej inej súťaži vyhlasovanej Ministerstvom školstva, výskumu, vývoja a mládeže SR.
+
+\vspace{1.5cm}
+\noindent
+\begin{minipage}[t]{0.5\textwidth}
+    V Bratislave dňa ....................
+\end{minipage}
+\begin{minipage}[t]{0.5\textwidth}
+    \raggedleft
+    ........................................ \\
+    Maximilián Cenkner
+\end{minipage}
+\vspace{2cm}
 
 % -- POĎAKOVANIE --
 \newpage
@@ -124,137 +300,54 @@
 
 % -- OBSAH --
 \newpage
+\addtocontents{toc}{\protect\thispagestyle{empty}}
 \tableofcontents
 \thispagestyle{empty}
-\newpage
+
 
 % -- ZOZNAM SKRATIEK A ZNAČIEK --
+\newpage
+\thispagestyle{empty}
 \section*{Zoznam skratiek a značiek}
 \addcontentsline{toc}{section}{Zoznam skratiek a značiek}
 \printacronyms[%
-  heading=none, % Vypne podnadpisy, ak ich nechceš
-  sort=true     % Automaticky zoradi skratky abecedne
+  heading=none,
+  sort=true
 ]
 \newpage
 
-\section{Abstrakt}
+\thispagestyle{empty}
+\section*{Abstrakt}
+\addcontentsline{toc}{section}{Abstrakt}
 
-% Kľúčové slová patria tesne pod abstrakt
+Táto práca sa zaoberá návrhom a implementáciou softvérovej automatizácie optického
+meracieho pracoviska na Elektrotechnickom ústave Slovenskej akadémie vied, v.v.i.
+Cieľom je vytvoriť viacúčelový merací systém určený na optickú charakterizáciu polovodičových
+fotodetektorov, s primárnym zameraním na detektory ultrafialového žiarenia pásma C (100--280~nm), pričom
+práca dokumentuje implementáciu prvých dvoch zamýšľaných meraní -- meranie voltampérovej
+charakteristiky za svetla a tmy a meranie fotoresponzivity. Merania sú riadené a automatizované
+v jazyku Python, pričom súčasťou práce je aj detailné popísanie jednotlivých meracích
+prístrojov a ich zaradenie do softvérovej architektúry, vytvorenie používateľských
+rozhraní v jazykoch \ac{html}, \ac{css} a \ac{js}, návrh optickej trasy a metódy merania, validačné merania
+na overenie kvality a merania na reálnych vzorkách.
+
 \vspace{1cm}
-\noindent\textbf{Kľúčové slová:} % Tu neskôr doplníš 3-5 kľúčových slov, napr. automatizácia, Python, optické meranie...
+\noindent\textbf{Kľúčové slová:} Python, automatizácia, optická charakterizácia, optické pracovisko, spektrálna responzivita, voltampérová charakteristika
 \newpage
-\section{Úvod}
 
-% MERACIE PRÍSTROJE
-\begin{comment}
-Identifikácia a primárna funkcia
-
-Kľúčové technické parametre: Rozsahy, citlivosť, presnosť alebo iné fyzikálne limity. Uvádzaj len tie, ktoré sú relevantné pre tvoje meranie (napr. rozsah od 20 mA po 2 nA). Nemusíš prepisovať celý datasheet.
-Komunikačné rozhranie: Keďže je tvoja SOČ zameraná na automatizáciu v Pythone, pri každom prístroji povinne uveď, cez aký port (USB, GPIB, RS-232, Ethernet) a akým jazykom/protokolom (SCPI príkazy, špecifické API výrobcu) s ním počítač komunikuje.
-
-Úloha na pracovisku: Jasné prepojenie s experimentom. Prečo tam ten prístroj je a čo konkrétne robí?
-\end{comment}
-
-\newpage
-\section{Použité meracie zariadenia}
-\subsection{KEITHLEY 6487 Picoammeter/Voltage Source}
-KEITHLEY 6487 Picoammeter/Voltage Source je pikoampérmeter s vysokým rozlíšením,
-programovateľný s využitím \ac{scpi} príkazov cez port \ac{gpib} alebo \ac{rs-232}. Uvedený model 6487 dokáže merať prúd v 8 rôznych meracích rozsahoch, a to od 20~mA až po 2~nA. Pri meraniach sme použili tento prístroj aj ako zdroj $\pm 500$~V DC\footfullcite[s. 10]{keithley6487}.
-
-Na pracovisku je prístroj pripojený k počítaču cez rozhranie \ac{gpib} pomocou prevodníka \ac{gpib}--\acs{usb} od firmy Agilent (Keysight), ktorý vyžaduje inštaláciu ovládačov Keysight IO Libraries Suite. V jazyku Python s prístrojom komunikujeme pomocou knižnice PyVISA\footfullcite{pyvisa}, cez ktorú odosielame \ac{scpi} príkazy a čítame namerané hodnoty. Pri meraní voltampérovej charakteristiky prístroj nastavuje napätie na vzorke a zároveň meria prúd, pri meraní responzivity slúži ako zdroj konštantného predpätia vzorky.
-
-\subsection{Energetiq Fiber Coupled Laser-Driven Light Source EQ-99X-FC-S}
-EQ-99X-FC-S je širokopásmový zdroj svetla s výstupnou optickou cestou a technológiou \ac{ldls}, ktorá pomocou zaostrených laserových lúčov vytvára plazmu, ktorá je zdrojom svetla. Svetelná šírka pásma vychádzajúca zo zdroja je v rozmedzí od 190~nm do 3500~nm, čo vyhovuje nášmu cieľu merať v rozmedzí \ac{uv-c} na svetelnom spektre. S prístrojom nie je možné komunikovať cez rozhranie PC\footfullcite{ldls}.
-
-\newpage
-\subsection{Monochromator LOT Quantum Design MSH-300M}
-MSH-300 je monochromátor typu Czerny-Turner s ohniskovou vzdialenosťou 300~mm a 3 difrakčnými mriežkami slúžiacimi pre vyfiltrovanie zadanej vlnovej dĺžky. Monochromátor má 2 štrbiny slúžiace ako výstup a vstup pre svetlo, ktoré sú nastaviteľné s minimálnou a maximálnou šírkou od 10~\textmu m až do 10~mm. S prístrojom je možné komunikovať cez rozhranie \ac{usb}, a to pomocou \ac{dll} knižnice poskytnutej výrobcom\footfullcite{msh300m}.
-
-Náš monochromátor je osadený mriežkami s hustotou 1800, 1200 a 600 vrypov/mm, optimalizovanými na vlnové dĺžky 250~nm, 500~nm a 1250~nm. Medzi mriežkami prepína automaticky podľa nastavenej vlnovej dĺžky, a to pri 400~nm a 1000~nm. Keďže knižnica \ac{dll} od výrobcu je 32-bitová, ovládanie monochromátora beží v samostatnom 32-bitovom procese jazyka Python, s ktorým hlavný program komunikuje pomocou protokolu \ac{xml-rpc}. Na pracovisku monochromátor vyberá zo širokopásmového svetla zdroja \ac{ldls} úzke spektrálne pásmo so zadanou vlnovou dĺžkou, ktorým sa osvetľuje meraná vzorka.
-
-\subsection{Referenčné fotodetektory}
-Pri meraní responzivity potrebujeme poznať optický výkon svetla dopadajúceho na vzorku. Na tento účel používame referenčné fotodetektory so známou (kalibrovanou) spektrálnou responzivitou. Z nameraného fotoprúdu referenčného detektora vypočítame optický výkon svetla, ktorý následne porovnáme s fotoprúdom meranej vzorky. Fotoprúd referenčného detektora meriame lock-in zosilňovačom MFLI.
-
-\subsubsection{Thorlabs SM05PD2A Mounted Silicon Photodiode}
-SM05PD2A je kremíková fotodióda s osadeným senzorom typu Thorlabs FDS010, schopná snímať a konvertovať svetelný signál na fotoprúd $I_{ph}$ v rozmedzí od 200~nm do 1100~nm. Diódu je možné zapojiť do meracieho zariadenia pomocou koaxiálneho kábla s koncovkou \ac{bnc}\footfullcite{thorlabs_sm05pd2a}.
-
-\newpage
-\subsubsection{Newport 918D-UV-OD3R Photodiode Sensor}
-918D-UV-OD3R je kalibrovaný kremíkový fotodetektor so zvýšenou citlivosťou v UV oblasti, určený na meranie nízkych optických výkonov v rozsahu vlnových dĺžok od 200~nm do 1100~nm. Senzor má priemer 11,3~mm a je vybavený prepínateľným atenuátorom s optickou hustotou OD3\footfullcite{newport_918d}. K detektoru je dodaný kalibračný certifikát s krivkou responzivity (v A/W) s krokom 10~nm, a to pre meranie s atenuátorom aj bez neho. Kalibračnú krivku sme previedli do digitálnej podoby a v programe ju používame na prepočet nameraného fotoprúdu na optický výkon.
-
-\subsection{Thorlabs ELL22 Motorized Neutral Density Filter Wheel Mount}
-ELL22 je motorizovaný držiak filtra\footfullcite{thorlabs_ell22}. V rámci nášho merania je držiak osadený kontinuálnym filtrom NDC-50C-4\footfullcite{thorlabs_ndc_50c_4}, ktorý dokáže v reálnom čase upravovať výkon (intenzitu) prechádzajúceho svetla. V našom prípade so zariadením komunikujeme pomocou rozšírenia Thorlabs ELLC2\footfullcite{thorlabs_ellc2}, ktoré obsahuje rozhranie \ac{usb}, cez ktoré komunikácia prebieha. Na automatizáciu v Pythone sme využili knižnicu pylablib\footfullcite{pylablib}, ktorá obsahuje vysokoúrovňové funkcie, ktoré zjednodušujú automatizáciu.
-
-\newpage
-\subsection{Thorlabs FW102C 6-position Filter Wheel}
-FW102C je motorizované filtrové koleso so 6 pozíciami pre optické filtre s priemerom 25~mm\footfullcite{thorlabs_fw102c}. Pre účely merania sú na jednotlivých pozíciách osadené nasledujúce dlhovlnné priepustné filtre (angl. \textit{longpass}):
-
-\begin{itemize}
-    \item Pozícia 1: Bez filtra, 100~\% prechod svetla
-    \item Pozícia 2: FGL280 \O25~mm N-WG280 Colored Glass Filter, 280~nm Longpass
-    \item Pozícia 3: FGL435 \O25~mm GG435 Colored Glass Filter, 435~nm Longpass
-    \item Pozícia 4: FGL530 \O25~mm OG530 Colored Glass Filter, 530~nm Longpass
-    \item Pozícia 5: FGL695 \O25~mm RG695 Colored Glass Filter, 695~nm Longpass
-    \item Pozícia 6: SM1PL Externally SM1-Threaded Plug (100~\% zakrytie svetla)
-\end{itemize}
-
-Filtre slúžia na odfiltrovanie nežiaducich kratších vlnových dĺžok (napr. vyšších difrakčných rádov monochromátora). Program pri každej zmene vlnovej dĺžky automaticky natočí koleso na vhodnú pozíciu: pod 290~nm na pozíciu 1, od 290~nm na pozíciu 2, od 445~nm na pozíciu 3, od 545~nm na pozíciu 4 a od 720~nm na pozíciu 5. So zariadením komunikujeme cez rozhranie \ac{usb} (virtuálny sériový port) pomocou knižnice pylablib\footfullcite{pylablib}.
-
-\newpage
-\subsection{Thorlabs MC2000B Optical Chopper}
-MC2000B je precízny optický svetelný chopper určený na moduláciu svetelného zväzku na danú frekvenciu. Kontinuálny zdroj svetla sa tak po prejdení chopperom mení na svetelné pulzy s určenou frekvenciou. Na MC2000B je možné osadiť rôzne typy clôn (angl. \textit{blade}) s danými parametrami. Pre účely merania sme použili clonu typu MC1F10HP s frekvenčným rozsahom $20$~Hz -- $1$~kHz\footfullcite{thorlabs_mc2000b}. So zariadením je možné komunikovať cez rozhranie \ac{usb} pomocou knižnice mc2000b v jazyku Python\footfullcite{mc2000b_docs}. Modulácia svetla umožňuje následné synchrónne meranie fotoprúdu lock-in zosilňovačmi MFLI na frekvencii choppera.
-
-\subsection{Zurich Instruments MFLI Lock-In Amplifier 500~kHz}
-MFLI je digitálny lock-in zosilňovač s frekvenčným rozsahom od DC do 500~kHz (po rozšírení až do 5~MHz). Na prednom paneli obsahuje jeden prúdový a jeden diferenciálny napäťový signálový vstup a vstupný signál digitalizuje 16-bitovým prevodníkom so vzorkovacou frekvenciou 60~MSa/s\footfullcite{zurich_mfli}. Lock-in zosilňovač z meraného signálu vyberá iba zložku s frekvenciou referenčného signálu (v našom prípade frekvenciou choppera), čím potláča šum a jednosmerné pozadie signálu, napríklad temný prúd fotodetektora.
-
-Na pracovisku používame dva prístroje MFLI: jeden meria fotoprúd referenčného detektora a druhý fotoprúd meranej vzorky. Aby boli obidve merania časovo zosúladené, prístroje sú synchronizované funkciou \ac{mds}, ktorá vyžaduje ich prepojenie synchronizačnými káblami. S počítačom komunikujú cez sieťové rozhranie Ethernet (1GbE) prostredníctvom dátového servera softvéru LabOne. V jazyku Python ich ovládame pomocou knižnice zhinst-toolkit\footfullcite{zhinst_toolkit}, ktorá umožňuje nastavovať parametre prístroja (napr. časovú konštantu a rád filtra demodulátora či rozsah prúdového vstupu) a čítať namerané dáta.
-
-\newpage
-\section{Voltampérová charakteristika}
-\subsection{Teoretický úvod}
-\subsection{Použité meracie prístroje}
-\subsection{Automatizácia merania a používateľské rozhranie}
-\subsection{Praktická ukážka}
-\subsection{Sumár merania}
-
-\newpage
-\section{Responzivita fotodetektorov}
-\subsection{Teoretický úvod}
-\subsection{Použité meracie prístroje}
-\subsection{Automatizácia merania a používateľské rozhranie}
-\subsection{Praktická ukážka}
-\subsection{Sumár merania}
-
-\newpage
-\section{CPM -- Metóda konštantného fotoprúdu}
-\subsection{Teoretický úvod}
-\subsection{Použité meracie prístroje}
-\subsection{Automatizácia merania a používateľské rozhranie}
-\subsection{Praktická ukážka}
-\subsection{Sumár merania}
-
-
-% -- ZÁVER --
-\newpage
-\section{Záver}
-% Sem príde zhrnutie, zovšeobecnenie, hodnotenie, prínos, návrh riešení a odporúčania do budúcnosti.
+% -- KAPITOLY --
+\input{chapters/01_uvod}
+\input{chapters/02_pristroje}
+\input{chapters/03_metodika}
+\input{chapters/04_iv}
+\input{chapters/05_responzivita}
+\input{chapters/06_zaver}
 
 % -- BIBLIOGRAFIA --
 \newpage
 \printbibliography[title={Zoznam použitej literatúry}]
 
 % -- PRÍLOHY --
-\newpage
-\section*{Prílohy}
-\addcontentsline{toc}{section}{Prílohy} 
-
-\subsection*{Príloha A: Schéma zapojenia prístrojov}
-\begin{figure}[htbp]
-    \centering
-    % Odkomentuj tento riadok a uprav názov súboru, keď nahráš obrázok
-    % \includegraphics[width=0.8\textwidth]{schema_zapojenia.png}
-    \caption{Detailná schéma prepojenia pikoampérmetra a Lock-In zosilňovača.}
-    \label{fig:schema_zapojenia}
-\end{figure}
+\input{chapters/prilohy}
 
 \end{document}

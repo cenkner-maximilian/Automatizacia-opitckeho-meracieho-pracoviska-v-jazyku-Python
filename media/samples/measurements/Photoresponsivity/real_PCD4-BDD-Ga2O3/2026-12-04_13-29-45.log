@@ -1,0 +1,13 @@
+(2026-12-04 13:29:45 - INFO): (FW102C) Connected.
+(2026-12-04 13:29:45 - INFO): (FW102C) Available positions: 1: <290, 2: 290 nm, 3: 445 nm, 4: 545 nm, 5: 720 nm, 6: Black out
+(2026-12-04 13:29:45 - INFO): (MSH300) Set slit width to 0 mm.
+(2026-12-04 13:29:46 - INFO): (MC2000B) Enabled (target=21 Hz, blade=MC1F10HP, outref=inner, refoutfreq=0 Hz).
+(2026-12-04 13:29:46 - INFO): (MFLI) Starting Multi-Device Sync (MDS)...
+(2026-12-04 13:29:46 - INFO): (MFLI) MDS already locked.
+(2026-12-04 13:29:46 - INFO): (Measurement) MFLIs configured: TC=0.998 s, order=4, sinc=True, settle~10.0 s, poll=10.0 s
+(2026-12-04 13:29:48 - INFO): (MC2000B) Chopper stabilized at 21.0 Hz.
+(2026-12-04 13:29:48 - INFO): (MFLI) Locking external reference to 21.00 Hz with automode=2 (Low BW) (attempt 1/4)...
+(2026-12-04 13:29:50 - INFO): (Measurement) finalized with reason: aborted
+(2026-12-04 13:29:50 - WARNING): Measurement aborted.
+(2026-12-04 13:29:50 - INFO): (MSH300) Set slit width to 0 mm.
+(2026-12-04 13:29:51 - INFO): (FW102C) Disconnected.

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<measurement_config app="iv_measurement" version="1">
+  <metadata>
+    <date>2026-12-11 16:07:50</date>
+    <file_name>fds010</file_name>
+    <save_path>C:/Users/eleklab/Desktop/Python aplikacie/media/IV/11-12-26</save_path>
+    <description>fds010</description>
+    <mode>dark_light</mode>
+  </metadata>
+  <output_files>
+    <save_xml>true</save_xml>
+    <save_txt>true</save_txt>
+    <save_logs>true</save_logs>
+  </output_files>
+  <sample>
+    <name>FDS010</name>
+    <active_area_m2>8.1e-05</active_area_m2>
+  </sample>
+  <keithley>
+    <start_voltage>0.0</start_voltage>
+    <end_voltage>0.8</end_voltage>
+    <step_voltage>0.05</step_voltage>
+    <i_lim>0.025</i_lim>
+    <averaging_pts>2</averaging_pts>
+    <settle_time>0.2</settle_time>
+    <nplc>1.0</nplc>
+    <dual_sweep>false</dual_sweep>
+  </keithley>
+  <msh300>
+    <wavelength>740.0</wavelength>
+    <slit_width>5.0</slit_width>
+  </msh300>
+</measurement_config>

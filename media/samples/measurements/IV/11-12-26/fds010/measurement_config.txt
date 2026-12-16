@@ -1,0 +1,26 @@
+=========================================
+IV-CHARACTERISTICS MEASUREMENT CONFIGURATION
+=========================================
+Date:               2026-12-11 16:07:50
+File Name:          fds010
+Measurement Mode:   dark_light
+Sample Name:        FDS010
+Sample Active Area: 8.1e-05 m^2
+
+--- KEITHLEY 6487 SWEEP ---
+Start Voltage:      0.0 V
+Stop Voltage:       0.8 V
+Step Voltage:       0.05 V
+Dual Sweep:         NO (single pass)
+Sweep Points/Pass:  17
+Source Range:       10 V
+Current Limit:      0.025 A
+Averaging Points:   2
+Settle Time:        0.2 s
+Integration (NPLC): 1 PLC
+
+--- ILLUMINATION (MSH-300 / FW102C) ---
+Wavelength:         740 nm
+Slit Width:         5 mm
+FW102C Filter Wheel: Connected
+=========================================
