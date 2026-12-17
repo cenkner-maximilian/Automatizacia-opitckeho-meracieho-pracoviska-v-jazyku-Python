@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber out/main"] 1797431852.7175 "out/main.bcf" "out/main.bbl" "out/main" 1797437254.69091 0
-  "literatura.bib" 1797428804 4975 2d9342dea43a1d88bb330b1433c1024f ""
-  "out/main.bcf" 1797437254 110874 ce58e1a823ca7fc24a9af57d8c108d9c "pdflatex"
+["biber out/main"] 1797519921.85627 "out/main.bcf" "out/main.bbl" "out/main" 1797522497.2045 0
+  "literatura.bib" 1797519221 5291 750a4474d05cd147bc0e8de910b31d07 ""
+  "out/main.bcf" 0 -1 0 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1797437245.36066 "main.tex" "out/main.pdf" "main" 1797437254.69207 0
+["pdflatex"] 1797522495.36436 "main.tex" "out/main.pdf" "main" 1797522497.20526 2
   "c:/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1797430481 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1797430572 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/adobe/courier/pcrb8r.tfm" 1797430418 1292 3059476c50a24578715759f22652f3d0 ""
@@ -24,6 +24,9 @@
   "c:/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmri8r.tfm" 1797431446 4640 532ca3305aad10cc01d769f3f91f1029 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmri8t.tfm" 1797431446 6944 94c55ad86e6ea2826f78ba2240d50df9 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1200.tfm" 1797430489 3584 f80ddd985bd00e29e9a6047ebd9d4781 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1797430235 1004 54797486969f23fa377b128694d548df ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1797430235 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmex10.tfm" 1797430356 992 662f679a0b3d2d53c1b94050fdaa3f50 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm" 1797430356 1524 4414a8315f39513458b80dfc63bff03a ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi6.tfm" 1797430356 1512 f21f83efb36853c0b70002322c1ab3ad ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi8.tfm" 1797430356 1520 eccf95517727cb11801f4f1aee3a21b4 ""
@@ -74,6 +77,11 @@
   "c:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty" 1797431336 21514 b7557edcee22835ef6b03ede1802dad4 ""
   "c:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty" 1797431517 7008 f92eaa0a3872ed622bbf538217cd2ab7 ""
   "c:/texlive/2026/texmf-dist/tex/latex/acro/acro.sty" 1797430216 178052 0b088573a22651c53f2799ddef651117 ""
+  "c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty" 1797430236 2222 19e175673ef879f3f232f36ac15767a8 ""
+  "c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty" 1797430236 4173 c36014b45333fb59a0b1c1ba84df10f4 ""
+  "c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty" 1797430236 88003 43ec8826b1b63219465c2c3c37ef96ec ""
+  "c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty" 1797430236 4474 e8e78ae89fe9e8de1decac472cd058c2 ""
+  "c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty" 1797430236 2444 36e5f1f30499f6cbfa9dd86e6d643841 ""
   "c:/texlive/2026/texmf-dist/tex/latex/base/article.cls" 1797430787 20144 c320f103d647f141332f1a6594e2527e ""
   "c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty" 1797430787 5275 144143a313c6836f22c335763a058d22 ""
   "c:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty" 1797430787 5525 94f52e364016c69f3403e06467f7b385 ""
@@ -150,10 +158,10 @@
   "chapters/02_pristroje.tex" 1797428804 9226 e4a248d567a7dd238f15057e4edf90fc ""
   "chapters/03_metodika.tex" 1797436550 5645 ce852a01098ba1982ad20f052d5d533f ""
   "chapters/04_iv.tex" 1797437244 596 51d47ebd7ed25fc230bfd075b828e08f ""
-  "chapters/05_responzivita.tex" 1797428804 310 7303a9d2d5c2dd72869eafa5693d8286 ""
+  "chapters/05_responzivita.tex" 1797522493 1761 bb05385635f1abbb93e89d5b3538caca ""
   "chapters/06_zaver.tex" 1797428804 157 03945b885487049991e9e438130119cc ""
-  "chapters/prilohy.tex" 1797436240 9767 f1dc1ad8dc281f6c1f559fb93e24c1aa ""
-  "main.tex" 1797436402 9931 fe970bbc7b5729f6bcdc88271934e58c ""
+  "chapters/prilohy.tex" 1797522493 10209 8530527f21cf8d7e31ed9e6bcafd7d44 ""
+  "main.tex" 1797512224 9953 bbe4b347b192090bd457d365a50c4d1e ""
   "media/UI/iv2.png" 1797428804 131695 46391fc1ea4c28e3aad2ac05cf2f2779 ""
   "media/devices/LDLS/eq_EQ-99XFC_ce01_en,0.jpg" 1797428804 260827 33c413694ac2c552106547977c8fcbb3 ""
   "media/devices/LDLS/scheme.png" 1797428804 822858 f105177cacecbf75b1eacbf803ad2d51 ""
@@ -172,11 +180,11 @@
   "media/samples/pcd4-bdd-gao/1-uv.png" 1797428805 8301280 85a9e1404a89c004dbe8eb0536020b2e ""
   "media/schemes/legenda.jpg" 1797428805 1137840 ae6adb35496d70d42b6b284cb6ec1dbd ""
   "media/schemes/scheme_pcd4.png" 1797436590 61455 dfcf02f1eb82f981312ff1ab0fde85d0 ""
-  "out/main.aux" 1797437254 21149 94b41cd5f126c574d03971c28385e743 "pdflatex"
-  "out/main.bbl" 1797431854 28711 287779e65bd7096cac004ecde34309b7 "biber out/main"
-  "out/main.out" 1797437254 5806 378c695aa2f440ec03cf11f4e1d80d48 "pdflatex"
-  "out/main.run.xml" 1797437254 2443 072b864390094e5f9e9d6d50bc38f290 "pdflatex"
-  "out/main.toc" 1797437254 7737 ebc7daef4453a710d9e79fb07f172592 "pdflatex"
+  "out/main.aux" 1797522497 485 a4bc7ae5e1b3727530fb270f54b70a63 "pdflatex"
+  "out/main.bbl" 0 -1 0 "biber out/main"
+  "out/main.out" 1797522497 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "out/main.run.xml" 1797520838 2443 072b864390094e5f9e9d6d50bc38f290 ""
+  "out/main.toc" 1797520838 7854 57a931ec27c410a9c5f1d6e62127f57a ""
   (generated)
   "out/main.aux"
   "out/main.bcf"
@@ -184,6 +192,4 @@
   "out/main.log"
   "out/main.out"
   "out/main.pdf"
-  "out/main.run.xml"
-  "out/main.toc"
   (rewritten before read)
