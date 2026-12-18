@@ -1,7 +1,6 @@
 \newpage
 \section{Responzivita fotodetektorov}
 \subsection{Teoretický úvod}
-\subsubsection*{Základná definícia}
 Fotoresponzivita je jedna z metrík udávajúca efektivitu odozvy detektora (jeho vygenerovaný prúd) pri konkrétnom výkone dopadajúcom na vzorku, ktorý je ďalej závislý od vlnovej dĺžky a ďalších parametrov.\footfullcite{deen2012} Základný použitý vzťah, od ktorého sme ďalej odvodzovali podľa potreby merania, je
 \begin{align}
     R\left(\lambda\right) = \frac{I_{\mathrm{foto}} (\lambda)}{P_\lambda}\nonumber
@@ -14,11 +13,20 @@ Kde:
 \end{itemize}
 
 Všeobecne platí, že na základe šírky zakázanej oblasti (angl. \textit{band gap} $\mathrm{[eV]}$, t.j. energia, ktorú v našom prípade dopadajúcimi fotónmi musíme dodať elektrónom vo vzorke, aby sme ich vybudili, rôzna od materiálu k materiálu), vieme určiť, pri ktorej vlnovej dĺžke svetla $\lambda$ bude responzivita fotodetektora najvyššia. Táto hodnota je však ideálna, pre vzorky bez výrobných defektov, a preto je dôležité responzivitu skúmať aj experimentálne.
+\subsection{Použité meracie prístroje}
+\subsubsection{Energetiq Fiber Coupled LDLS EQ-99X-FC-S}
+Generácia zloženého svetelného zväzku, zapnutie možné iba manuálne, bez automatizácie.
 
-\subsubsection*{Detaily špecifické pre meranie}
-Základom každého optického merania je kvalita samotnej optickej cesty. Jej schéma je uvedená v Prílohe~C (Obr. \ref{fig:})
+\subsubsection{Monochromator LOT Quantum Design MSH-300M}
+Odfiltrovanie zloženého svetelného zväzku na monochromatický. Počas meracieho cyklu je úlohou zariadenia kontinuálna zmena vlnovej dĺžky $\lambda$ medzi jednotlivými za sebou idúcimi meracími segmentami.
 
-\subsection{Použité meracie prístroje }
+\subsubsection*{Komunikácia s monochromátorom}
+Na komunikáciu so zariadením, ktorého ovládací \ac{dll} skript podporuje iba 32-bitové rozhranie, bol vytvorený samostatný 32-bitový Python server pomocou
+\code{xmlrpc.server} knižnice, ktorý priamo komunikuje s \ac{dll} súborom od výrobcu. Merací skript najskôr pošle požiadavku na server v XML formáte, napr. na uzavretie štrbín monochromátora, odkiaľ je požiadavka odoslaná do \ac{dll} skriptu, ktorý už priamo komunikuje s monochromátorom.
+
+\subsubsection{}
+\subsubsection*{}
+\subsubsection*{}
 
 \subsection{Automatizácia merania}
 \subsection{Praktická ukážka}
