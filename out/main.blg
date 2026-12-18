@@ -1,14 +1,14 @@
-[0] Config.pm:344> INFO - This is Biber 2.24
-[0] Config.pm:347> INFO - Logfile is 'out/main.blg'
-[128] biber-MSWIN64:357> INFO - === 
-[171] Biber.pm:434> INFO - Reading 'out/main.bcf'
-[292] Biber.pm:1017> INFO - Found 15 citekeys in bib section 0
-[312] Biber.pm:4507> INFO - Processing section 0
-[325] Biber.pm:4700> INFO - Looking for bibtex file 'literatura.bib' for section 0
-[380] bibtex.pm:1752> INFO - LaTeX decoding ...
-[396] bibtex.pm:1558> INFO - Found BibTeX data source 'literatura.bib'
-[568] UCollate.pm:95> INFO - Overriding locale 'sk-SK' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[568] UCollate.pm:95> INFO - Overriding locale 'sk-SK' defaults 'variable = shifted' with 'variable = non-ignorable'
-[568] Biber.pm:4336> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'sk-SK'
-[591] bbl.pm:707> INFO - Writing 'out/main.bbl' with encoding 'UTF-8'
-[610] bbl.pm:810> INFO - Output to out/main.bbl
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'out/main.blg'
+[47] biber-darwin:342> INFO - === Fri Dec 18, 2026, 15:54:47
+[58] Biber.pm:421> INFO - Reading 'out/main.bcf'
+[111] Biber.pm:1002> INFO - Found 15 citekeys in bib section 0
+[122] Biber.pm:4487> INFO - Processing section 0
+[128] Biber.pm:4678> INFO - Looking for bibtex file 'literatura.bib' for section 0
+[129] bibtex.pm:1713> INFO - LaTeX decoding ...
+[137] bibtex.pm:1519> INFO - Found BibTeX data source 'literatura.bib'
+[246] UCollate.pm:68> INFO - Overriding locale 'sk-SK' defaults 'variable = shifted' with 'variable = non-ignorable'
+[246] UCollate.pm:68> INFO - Overriding locale 'sk-SK' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[246] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'sk-SK'
+[261] bbl.pm:676> INFO - Writing 'out/main.bbl' with encoding 'UTF-8'
+[270] bbl.pm:779> INFO - Output to out/main.bbl
